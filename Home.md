@@ -1,1 +1,1 @@
-Welcome to the lijun wiki!
+## [知识点](https://github.com/rainmanqqst/lijun/wiki/%E7%9F%A5%E8%AF%86%E7%82%B9)
